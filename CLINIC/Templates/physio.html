@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>physioWalid Rehab & Consults</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; line-height:1.6; }
+    header { background:#00796b; color:white; padding:20px; text-align:left; }
+    header p{ font-style: italic; margin-left: 4rem; margin-top: -1.5rem;}
+    nav { background:#004d40; padding:10px; text-align:center;}
+    nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; justify-content: space-between; gap: 2rem; }
+    section { padding:20px; }
+    .container { max-width:900px; margin:auto; }
+    footer { background:#333; color:white; text-align:center; padding:10px; margin-top:20px; }
+    form input, form textarea { width:100%; padding:10px; margin:5px 0; border:1px solid #ccc; border-radius:5px; }
+    form button { background:#00796b; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer; }
+    form button:hover { background:#004d40; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1> <img src="path-to-source/rod-of-asclepius" <!--alt="rod-of-asclepius symbol-->"> PhysioWalid Rehab & Consults</h1>
+  <p>Helping you move, live and feel better.</p>
+</header>
+<div class="cont">
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#consultation">Consultation</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <div class="container">
+    <h2>About Us</h2>
+    <p>physioWalid Clinic provides expert physiotherapy services with personalized care.
+       Our mission is to help patients recover, restore mobility, and improve their quality of life.</p>
+  </div>
+</section>
+
+<section id="services" style="background:url(phy.jpg); background-size: contain;">
+  <div class="container" style="background:#f4f4f4;">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Orthopedic Rehabilitation</li>
+      <li>Sports Injury Therapy</li>
+      <li>Neurological Physiotherapy</li>
+      <li>Pain Management</li>
+      <li>Manage stroke arthritis, back pain and others</li>
+      <li>Post-Surgery Recovery</li>
+    </ul>
+  </div>
+</section>
+
+<section id="consultation">
+  <div class="container">
+    <h2>Book a Consultation</h2>
+    <form action="/consultation" method="POST">
+      <label>Name:</label>
+      <input type="text" name="name" placeholder="Patient's Full Name" required>
+    
+      <label>Email:</label>
+      <input type="email" name="email" placeholder="Patient's Email" required>
+    
+      <label>Preferred Date:</label>
+      <input type="date" name="date" placeholder="Date of Enquiry" required>
+    
+      <label>Message:</label>
+      <textarea name="message" rows="4"></textarea>
+    
+      <button type="submit">Submit</button>
+    </form>  </div>
+</section>
+
+<section id="contact" style="background:url(phy.jpg); background-size: contain;">
+  <div class="container" style="background:#f4f4f4;" >
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> Tatari Ali Quarters, Azare, Bauchi State. <br> Masallacin Sarki, Mandawari, Kano, Kano State.</p>
+    <p><strong>Email:</strong> physiowalid@gmail.com</p>
+    <p><strong>Phone/Whatsapp:</strong> +2347040952663</p>
+  </div>
+</section>
+</div>
+<footer>
+  <p>&copy; 2025 physioWalid Clinic. All Rights Reserved.</p>
+  <p>By ADLE Webdesigns</p>
+</footer>  
+</body>
+</html>
